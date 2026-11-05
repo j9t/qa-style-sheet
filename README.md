@@ -8,7 +8,7 @@ The QA style sheet highlights specific HTML problems like use of deprecated elem
 
 ## 3 Ways to Use the QA Style Sheet
 
-1. Use it on demand as a [**bookmarklet**](https://j9t.github.io/qa-style-sheet/bookmarklet.html): Add the bookmarklet or favelet, respectively, to your bookmarks and access it when needed. When customizing the style sheet better [compress it](https://frontenddogma.com/tools/#exploration-code-optimization), [generate a new bookmarklet](https://www.squarefree.com/userstyles/make-bookmarklet.html), but make sure to add `%20newSS.id%20=%20'x-qa';` to the bookmarklet code to avoid false positives when it comes to style sheet references on a page (this assumes you’re keeping the `#x-qa` selector in the QA style sheet, too).
+1. Use it on demand as a [**bookmarklet**](https://j9t.github.io/qa-style-sheet/bookmarklet.html): Add the bookmarklet or favelet, respectively, to your bookmarks and access it when needed. When customizing the style sheet better [compress it](https://dxsrc.org/tools/#exploration-code-optimization), [generate a new bookmarklet](https://www.squarefree.com/userstyles/make-bookmarklet.html), but make sure to add `%20newSS.id%20=%20'x-qa';` to the bookmarklet code to avoid false positives when it comes to style sheet references on a page (this assumes you’re keeping the `#x-qa` selector in the QA style sheet, too).
 
 2. Temporarily import the style sheet in your project’s default style sheet. Do not forget to remove the style sheet reference after [testing](https://j9t.github.io/qa-style-sheet/test.html).
 
