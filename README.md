@@ -2,7 +2,7 @@
 
 The QA style sheet [looks for a new owner](https://plus.google.com/+JensOMeiert/posts/KGcMaJCP5wY). [Please contact Jens.](https://meiert.com/contact/)
 
----
+***
 
 The QA style sheet highlights specific HTML problems like use of deprecated elements, inaccessible images, layout tables, empty elements, or styling-related maintenance issues. Theoretically, it is “unobtrusive” in a sense that when everything’s fine it won’t cause any visible changes.
 
@@ -35,6 +35,6 @@ While Eric A. Meyer once published a [comparable style sheet](https://meyerweb.c
   - `style` elements;
   - more than one `link` elements with `rel=stylesheet` attribute.
 
----
+***
 
 The style sheet is unmaintained (as of November 29, 2024). [Contributions welcome.](https://github.com/j9t/qa-style-sheet/issues)
